@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.*
+artifacts
+cache
+typechain
+frontend/node_modules
+frontend/.next
+

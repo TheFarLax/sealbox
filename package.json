@@ -1,0 +1,23 @@
+{
+  "name": "sealbox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^25.2.3",
+    "chai": "^6.2.2",
+    "ethers": "^5.8.0",
+    "hardhat": "^2.22.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.10.0",
+    "dotenv": "^17.3.1"
+  }
+}
